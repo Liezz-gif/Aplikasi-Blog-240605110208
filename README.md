@@ -105,3 +105,6 @@ php artisan serve
 ```
 
 ### 10. Buka di Browser
+
+Link video demontrasi project
+https://youtu.be/_Q2NTf_lAe8
